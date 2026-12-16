@@ -67,6 +67,18 @@ The comparison uses totals for each category. It checks schema and layout, but t
 - Use local, available files. The scanner cannot reliably detect every cloud placeholder, mapped network drive, bind mount, volume boundary or concurrent change. Cloud software may fetch content when hashing. Avoid rapidly changing or untrusted trees.
 - Exit codes are `0` for a completed scan (review exclusions), `1` for errors or detected changes, and `2` for invalid input. An incomplete report can undercount usage.
 
+## Windows long paths
+
+If a file appears in a listing but opening it reports “path not found”, check whether the full path length matters. The scanner uses extended paths internally for local Windows drives. Pass an ordinary folder path and leave system settings alone.
+
+To test the boundary without scanning your projects, run this optional experiment from the repository root on Windows.
+
+```powershell
+py -3 -I -B examples/windows_long_paths.py
+```
+
+The experiment creates four temporary files, checks them through two path forms, runs the scanner on that folder and removes its own test data. Expect **4 files, 10 logical bytes, 0 errors** and exit code 0. Ordinary reads may also succeed on your system. See the [results, limitations and troubleshooting steps](docs/windows-long-paths.md). For real scans, check the skipped counts even when totals look plausible.
+
 ## Reproduce and contribute
 
 ```sh
