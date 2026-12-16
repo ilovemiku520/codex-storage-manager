@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.json
+*.jsonl
+*.csv
+*.zip
+.env*
+.DS_Store
+Thumbs.db
+reports/
+work/
+outputs/

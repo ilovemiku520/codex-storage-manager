@@ -1,0 +1,39 @@
+name: Compatibility report / 兼容性反馈
+description: Share an anonymized measurement difference or a small reproduction.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Prefer invented examples. Omit private paths, user names, credentials, screenshots, raw reports and logs.
+        本帖公开。请优先使用合成示例，勿附私人路径、用户名、密钥、截图、原始报告或日志。
+  - type: input
+    id: environment
+    attributes:
+      label: OS family, Python version and filesystem if known / 系统、Python 版本及文件系统
+      placeholder: e.g. Linux, Python 3.13, ext4
+    validations:
+      required: true
+  - type: dropdown
+    id: layout
+    attributes:
+      label: Layout / 布局
+      options:
+        - dated
+        - folders
+        - single
+        - other
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal synthetic example / 最小合成示例
+      description: Describe the file sizes, link types and options using fictional names.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed totals / 预期与实际统计
+      description: Include just aggregate sizes, skipped counts and exit code. Please review for privacy.
+    validations:
+      required: true
