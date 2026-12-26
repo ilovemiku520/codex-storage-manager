@@ -1,6 +1,6 @@
 # Codex Storage Manager 使用说明
 
-[English](README.md) · [跨平台测试结果](https://github.com/ilovemiku520/codex-storage-manager/actions/workflows/test.yml) · [案例与复现](docs/case-study.md) · [MIT 许可证](LICENSE)
+[English](README.md) · [跨平台测试结果](https://github.com/ilovemiku520/codex-storage-manager/actions/workflows/test.yml) · [案例与复现](docs/case-study.md) · [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)
 
 这个独立社区工具用于回答两个问题。哪些本地任务占用空间最多？一次任务结束后，工作目录里多了多少数据？
 

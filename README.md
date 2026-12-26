@@ -1,6 +1,6 @@
 # Codex Storage Manager
 
-[简体中文](README.zh-CN.md) · [Test results](https://github.com/ilovemiku520/codex-storage-manager/actions/workflows/test.yml) · [Windows case study](docs/case-study.md) · [MIT license](LICENSE)
+[简体中文](README.zh-CN.md) · [Test results](https://github.com/ilovemiku520/codex-storage-manager/actions/workflows/test.yml) · [Windows case study](docs/case-study.md) · [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)
 
 **See which local tasks take space and how their sizes change.** The scanner reads file metadata by default. It can also compare file contents on request. It never deletes, moves, hard-links or uploads your files. No installation, telemetry, administrator rights or third-party Python packages are required.
 
